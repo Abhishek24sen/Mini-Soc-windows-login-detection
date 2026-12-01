@@ -1,0 +1,32 @@
+MINI SOC - WINDOWS LOGIN INVESTIGATION REPORT
+================================================
+Generated (UTC): 2026-11-30T16:14:22+00:00
+Input file: sample_security_events.csv
+Events analyzed: 8
+First event timestamp: 2026-11-30T10:00:00+05:30
+Last event timestamp:  2026-11-30T10:07:00+05:30
+
+EVENT SUMMARY
+------------------------------------------------
+4624 - Successful logon: 1
+4625 - Failed logon: 5
+4740 - Account locked out: 1
+4634 - Logoff: 1
+
+FAILED-LOGIN SOURCE REVIEW
+------------------------------------------------
+192.0.2.10: 5 failed event(s) - REVIEW
+
+ANALYST NOTES
+------------------------------------------------
+Review threshold: 5 failed event(s) per source address.
+Repeated failures are an investigation indicator, not proof of an attack.
+Confirm account, host, logon type, time window, and source with other evidence.
+Some Windows events do not include a usable source network address.
+
+RECOMMENDED NEXT STEPS
+------------------------------------------------
+1. Validate whether activity is expected (user typo, service, scheduled task).
+2. Review related events and affected accounts with an authorized administrator.
+3. Check account lockout policy and MFA coverage where applicable.
+4. Preserve relevant logs and follow your organization's incident process.
